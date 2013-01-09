@@ -1,14 +1,14 @@
-1. **Pour commencer**
+### 1. Pour commencer
 
 
 
-2. **Pour aller + loin**
+### 2. Pour aller + loin
 
 
 
-3. **Pour contribuer**
+### 3. Pour contribuer
 
 
 
-4. **Pour développer**
+### 4. Pour développer
 
