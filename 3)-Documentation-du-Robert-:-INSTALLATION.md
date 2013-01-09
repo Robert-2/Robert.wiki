@@ -5,7 +5,7 @@ Vous devez disposer d'un serveur LAMP (ou WAMP ou MAMP) comprenant :
 Assurez-vous d'avoir un accès au serveur MySQL pour la base de données.
 
 ### 2. Installation du Robert pas à pas
-
+* 
 
 
 ### 3. Problèmes connus
