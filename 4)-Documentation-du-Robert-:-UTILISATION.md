@@ -8,7 +8,3 @@
 
 ### 3. Pour contribuer
 
-
-
-### 4. Pour développer
-
