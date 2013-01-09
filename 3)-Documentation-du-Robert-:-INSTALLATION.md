@@ -13,11 +13,7 @@ Assurez-vous d'avoir un accès au serveur MySQL ainsi qu'un compte phpMyAdmin po
 * Cliquez sur l'onglet "Importer", puis sur le bouton "parcourir" allez chercher le fichier "BDD_default.sql" se trouvant dans le dossier "/config". Vous pouvez aussi copier-coller le contenu de ce fichier dans la zone de requête de l'onglet "SQL".
 * Uploadez le code source du Robert sur le serveur, dans le dossier racine du nom de domaine (ou sous-domaine) que vous avez choisi.
 * Connectez-vous au Robert grâce au log/pass suivant :
-`
-log : root
-
-pass: admin
-`
+> `log : root, pass: admin`
 
 
 ### 3. Problèmes connus
