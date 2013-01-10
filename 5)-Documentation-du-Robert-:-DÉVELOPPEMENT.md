@@ -13,7 +13,7 @@ Lorsque vous avez modifié le code source, pour ajouter une fonctionnalité ou c
 Ceci peut paraître trivial, mais il est important pour la lisibilité du code que l'on soit tous sur la même longueur d'onde en ce qui concerne la présentation...
 
 * **indentation** : merci d'indenter correctement votre code, avec des tabulations.
-* **nom des variables** : la première lettre doit être en minuscule. Merci d'utiliser des noms de variables compréhensibles, qui ont rapport avec leurs valeurs.  
+* **nom des variables** : la première lettre doit être en minuscule. Merci d'utiliser des noms de variables compréhensibles, qui ont un rapport avec leurs valeurs.  
 Ex : `$nomDeLaVar`, ou `$nom_de_la_var`
 * **accolades** : laisser celle d'ouverture sur la ligne de déclaration, et celle de fermeture sur une ligne seule.
 
