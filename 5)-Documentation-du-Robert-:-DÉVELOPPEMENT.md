@@ -44,7 +44,8 @@ Par exemple :
 `/inc` :  
 `/js` :  
 `/modals` :  
-`/pages ` :  
+`/pages ` :
+
 **TODO** 
 
 * **Détails concernant...**  
