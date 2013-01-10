@@ -46,10 +46,10 @@ Par exemple :
 `/modals` :  
 `/pages ` :
 
-**TODO** 
+*TODO*
 
 * **Détails concernant...**  
-Les fichiers `initInclude.php` : **TODO**
+Les fichiers `initInclude.php` : *TODO*
 
 
 ### 4. Liste des classes et leur utilisation  
@@ -68,4 +68,4 @@ Les fichiers `initInclude.php` : **TODO**
 * `Structure.class.php`  
 * `Tekos.class.php`  
 * `Users.class.php`  
-**TODO**
+*TODO*
