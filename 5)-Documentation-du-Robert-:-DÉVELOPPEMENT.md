@@ -45,15 +45,14 @@ Par exemple :
 `/js` :  
 `/modals` :  
 `/pages ` :  
-
+... **TODO**
 
 * **Détails concernant...**  
 Les fichiers `initInclude.php` : 
+**TODO**
 
 
-
-### 4. Liste des classes et leur utilisation
-
+### 4. Liste des classes et leur utilisation  
 * `Calendar.class.php`  
 * `Connecting.class.php`  
 * `Devis.class.php`  
@@ -69,4 +68,4 @@ Les fichiers `initInclude.php` :
 * `Structure.class.php`  
 * `Tekos.class.php`  
 * `Users.class.php`  
-
+**TODO**
