@@ -31,11 +31,44 @@ Par exemple :
 
 ### 3. La structure du Robert expliquée
 
-1. **Présentation de la structure des dossiers :**
-* 
+* **Présentation de la structure des dossiers :**
+
+`/BFLogs` :  
+`/bugHunter` :  
+`/classes` :  
+`/config` :  
+`/css` :  
+`/debug` :  
+`/fct` :  
+`/font` :  
+`/gfx` :  
+`/inc` :  
+`/js` :  
+`/modals` :  
+`/pages ` :  
 
 
-2. **Détails concernant...**
+* **Détails concernant...**
+
+Les fichiers `initInclude.php` : 
+
 
 
 ### 4. Liste des classes et leur utilisation
+
+* `Calendar.class.php`  
+* `Connecting.class.php`  
+* `Devis.class.php`  
+* `FPDF.class.php`  
+* `Infos.class.php`  
+* `Interlocuteur.class.php`  
+* `Liste.class.php`  
+* `Matos.class.php`  
+* `PDF_Devisfacture.class.php`  
+* `Pack.class.php`  
+* `Plan.class.php`  
+* `SortiePDF.class.php`  
+* `Structure.class.php`  
+* `Tekos.class.php`  
+* `Users.class.php`  
+
