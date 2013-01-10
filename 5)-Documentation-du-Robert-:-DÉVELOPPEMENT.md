@@ -1,11 +1,11 @@
 ### 1. Versionning, dépôt GIT et GitHub
 
-Le code source de Robert utilise le logiciel de versionning "Git". Vous pouvez créer un clone du dépôt grâce à la commande :
+Le code source de Robert utilise le [logiciel de versionning "Git"](http://fr.wikipedia.org/wiki/Git). Vous pouvez créer un clone du dépôt grâce à la commande :
 
 	git clone git://github.com/RobertManager/robert.git
 
-Ou bien, si vous avez un compte gitHub, grâce au bouton "Fork" (en haut de page), vous pourrez cloner le dépôt gitHub sur votre propre compte gitHub.  
-Lorsque vous avez modifié le code source, pour ajouter une fonctionnalité ou corriger un bug, vous pouvez faire un "Pull Request". Ceci nous préviendra qu'une nouvelle version du Robert est disponible, afin que nous puissions fusionner votre version à la version officielle (faire un "merge").
+Ou bien, si vous avez un compte gitHub, grâce au [bouton "Fork"](https://github.com/RobertManager/robert/fork_select) (en haut de page), vous pourrez cloner le dépôt gitHub sur votre propre compte gitHub.  
+Lorsque vous avez modifié le code source, pour ajouter une fonctionnalité ou corriger un bug, vous pouvez faire un ["Pull Request"](https://github.com/RobertManager/robert/pull/new/master). Ceci nous préviendra qu'une nouvelle version du Robert est disponible, afin que nous puissions fusionner votre version à la version officielle (faire un "merge").
 
 
 ### 2. Règles de base de présentation du code
@@ -31,8 +31,7 @@ Par exemple :
 
 ### 3. La structure du Robert expliquée
 
-* **Présentation de la structure des dossiers :**
-
+* **Présentation de la structure des dossiers :**  
 `/BFLogs` :  
 `/bugHunter` :  
 `/classes` :  
@@ -48,8 +47,7 @@ Par exemple :
 `/pages ` :  
 
 
-* **Détails concernant...**
-
+* **Détails concernant...**  
 Les fichiers `initInclude.php` : 
 
 
