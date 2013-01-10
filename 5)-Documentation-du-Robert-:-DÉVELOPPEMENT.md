@@ -31,7 +31,7 @@ Par exemple :
 
 ### 3. La structure du Robert expliquée
 
-* **Présentation de la structure des dossiers :**  
+* **Présentation de la structure des dossiers :**   
 `/BFLogs` :  
 `/bugHunter` :  
 `/classes` :  
@@ -45,11 +45,10 @@ Par exemple :
 `/js` :  
 `/modals` :  
 `/pages ` :  
-... **TODO**
+**TODO** 
 
 * **Détails concernant...**  
-Les fichiers `initInclude.php` : 
-**TODO**
+Les fichiers `initInclude.php` : **TODO**
 
 
 ### 4. Liste des classes et leur utilisation  
