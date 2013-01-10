@@ -8,6 +8,8 @@ Ou bien, si vous avez un compte gitHub, grâce au [bouton "Fork"](https://github
 Lorsque vous avez modifié le code source, pour ajouter une fonctionnalité ou corriger un bug, vous pouvez faire un ["Pull Request"](https://github.com/RobertManager/robert/pull/new/master). Ceci nous préviendra qu'une nouvelle version du Robert est disponible, afin que nous puissions fusionner votre version à la version officielle (faire un "merge").
 
 
+
+
 ### 2. Règles de base de présentation du code
 
 Ceci peut paraître trivial, mais il est important pour la lisibilité du code que l'on soit tous sur la même longueur d'onde en ce qui concerne la présentation...
@@ -29,6 +31,8 @@ Par exemple :
 * Inspirez-vous du code existant pour la présentation.
 
 
+
+
 ### 3. La structure du Robert expliquée
 
 * **Présentation de la structure des dossiers :** *TODO*  
@@ -48,8 +52,14 @@ Par exemple :
 
 ...
 
+* **Le système des "pages" Ajax** *TODO*
+
+...
+
 * **Détails concernant...**  
-Les fichiers `initInclude.php` : *TODO*
+Les fichiers `initInclude.php` : *TODO*  
+La base de données : *TODO*
+
 
 
 ### 4. Liste des classes et leur utilisation  
