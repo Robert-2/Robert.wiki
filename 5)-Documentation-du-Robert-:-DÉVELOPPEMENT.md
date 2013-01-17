@@ -1,3 +1,4 @@
+
 ### 1. Versionning, dépôt GIT et GitHub
 
 Le code source de Robert utilise le [logiciel de versionning "Git"](http://fr.wikipedia.org/wiki/Git). Vous pouvez créer un clone du dépôt grâce à la commande :
@@ -40,7 +41,7 @@ Par exemple :
 `/bugHunter` :  Ancien système de track des bugs   
 `/classes`   :  Les définitions de classes php  
 `/config`    :  Les paramètres pour accéder aux BDD et les infos de votre structure  
-`/css`       :  !  
+`/css`       :  hum hum ;)  
 `/debug`     :  interfaces pour tester certaines classes.  
 `/fct`       :  Les fichiers de fonctions   
 `/font`      :  Polices perso  
@@ -48,17 +49,33 @@ Par exemple :
 `/inc`       :  Classes d'initialisation ( chemins par défaut / connections / header HTML)  
 `/js`        :  Bibliothèques JS ( upload de fichiers, JQUERY ... )  
 `/modals`    :  Fenêtres modales de pages  
-`/pages `    :  Pages du site   
+`/pages `    :  Pages principales du site   
+  
+  
+* **Le système des "pages" Ajax**  
+  
+  
+
+Dans le dossier **/fct/** vous trouverez les fonctions.  
+Chaque module comprend au moins un fichier **\*_actions.php** et **\*_Ajax.js**.  
+Ainsi les fichiers en rapport avec la section 'matos' du site seront :  
+ 
+`matos_Ajax.js`  => Traitement des formulaires, Gestions des éléments de l'interface, Appels Ajax au fichier php   
+
+`matos_actions.php`  =>  Récupère les données et appelle les traitements, retourne le status en JSON à la page appelante  
+  
+`matos_tri_sousCat.php` =>  Des fonctions supplémentaires  uniquement pour gérer les sous catégories de matériel. Ces fonctions sont donc rassemblées dans un fichier extérieur à matos_actions.php  
+ 
 
 
-* **Le système des "pages" Ajax** *TODO*
+![structure php ajax bdd](http://www.robert.polosson.com/gfx/dev-tuto/structure_robert.jpg)
 
-...
+
+* **Structure de donnée & Base de Donnée**  
+
 
 * **Détails concernant...**  
 Les fichiers `initInclude.php` : *TODO*  
-La base de données : *TODO*
-
 
 
 ### 4. Liste des classes et leur utilisation  
@@ -77,4 +94,4 @@ La base de données : *TODO*
 * `Structure.class.php`  
 * `Tekos.class.php`  
 * `Users.class.php`  
-*TODO*
+
