@@ -1,3 +1,5 @@
+
+
 ### 1. Avant de commencer
 Vous devez disposer d'un serveur LAMP (ou WAMP ou MAMP) comprenant :
 * PHP5.2 ou ultérieur, avec la librairie "curl"
