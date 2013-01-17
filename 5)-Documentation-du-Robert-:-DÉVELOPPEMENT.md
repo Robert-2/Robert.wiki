@@ -35,22 +35,21 @@ Par exemple :
 
 ### 3. La structure du Robert expliquée
 
-* **Présentation de la structure des dossiers :** *TODO*  
-`/BFLogs` :  
-`/bugHunter` :  
-`/classes` :  
-`/config` :  
-`/css` :  
-`/debug` :  
-`/fct` :  
-`/font` :  
-`/gfx` :  
-`/inc` :  
-`/js` :  
-`/modals` :  
-`/pages ` :
+* **Présentation de la structure des dossiers :**  
+`/BFLogs`    :  Log des connections au site  
+`/bugHunter` :  Ancien système de track des bugs   
+`/classes`   :  Les définitions de classes php  
+`/config`    :  Les paramètres pour accéder aux BDD et les infos de votre structure  
+`/css`       :  !  
+`/debug`     :  interfaces pour tester certaines classes.  
+`/fct`       :  Les fichiers de fonctions   
+`/font`      :  Polices perso  
+`/gfx`       :  Les graphismes  
+`/inc`       :  Classes d'initialisation ( chemins par défaut / connections / header HTML)  
+`/js`        :  Bibliothèques JS ( upload de fichiers, JQUERY ... )  
+`/modals`    :  Fenêtres modales de pages  
+`/pages `    :  Pages du site   
 
-...
 
 * **Le système des "pages" Ajax** *TODO*
 
