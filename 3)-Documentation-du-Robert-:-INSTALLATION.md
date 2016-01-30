@@ -5,6 +5,21 @@ Vous devez disposer d'un serveur LAMP (ou WAMP ou MAMP) comprenant :
 * PhpMyAdmin
 Assurez-vous d'avoir un accès au serveur MySQL ainsi qu'un compte phpMyAdmin pour la base de données, et un accès FTP pour le transfert de fichiers vers le serveur.
 
+### 1.1 Cas d'installation portable sous windows avec ùWamp
+Cette procédure permet d'installer un environnement pour utiliser Robert sous windows. Cette installation ne permet qu'un accès depuis une machine physique aux données.
+* [Télécharger ùWamp](http://www.uwamp.com/file/UwAmp.zip), décompresser l'archive et ouvrir un explorateur de fichier dans ce répertoire 
+* [Télécharger Robert](https://github.com/RobertManager/robert/archive/master.zip)
+* Décompresser Robert dans le répertoire "www" de ùWamp
+* Revenir dans le dossier parent de ùWamp où se trouve le programme serveur uwamp.exe et l’exécuter.
+* Cliquer sur le bouton PHPMyAdmin, une fenêtre de navigation s'ouvre permettant de créer la base de donnée
+* * Entrez le nom d'utilisateur 'root' et le mot de passe 'root'. 
+* * Cliquer sur le menu 'Base de données'
+* * * Nous allons utiliser le nom par défaut 'robert' ( en minuscule ) et choisir l'interclassement 'utf8_general_ci'. La liste est longue, Il est vers la fin de celle ci. Cliquer sur 'Créer'.
+La base de donnée est maintenant crée, il faut maintenant l'initialiser sa structure.
+* * Sur la gauche de la fenêtre apparaît la liste des base de données. Cliquer sur 'robert'. Puis dans le menu en haut de la fenêtre vous verrez un bouton 'Importer'. Cliquer sur celui ci. Puis, une fois la page chargée sur 'Parcourir'.
+* * * Il faut maintenant choisir le fichier qui se trouve dans <chemin de uWamp>\www\rober-master\config\BDD_default.sql. Une fois le fichier sélectionné, il faut cliquer sur le bouton exécuter en bas de la page.
+
+
 ### 2. Installation du Robert pas à pas
 * **Téléchargez** le code source du Robert, et décompactez-le dans un dossier facile à retrouver.
 * Ouvrez le fichier " **common.inc** " se trouvant dans le dossier "/config".
