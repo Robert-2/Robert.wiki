@@ -19,6 +19,10 @@ La base de donnée est maintenant crée, il faut maintenant l'initialiser sa str
 * Sur la gauche de la fenêtre apparaît la liste des base de données. Cliquer sur 'robert'. Puis dans le menu en haut de la fenêtre vous verrez un bouton '****Importer****'. Cliquer sur celui ci. Puis, une fois la page chargée sur 'Parcourir'.
 * Il faut maintenant choisir le fichier qui se trouve dans <chemin de uWamp>\www\rober-master\config\BDD_default.sql. Une fois le fichier sélectionné, il faut cliquer sur le bouton exécuter en bas de la page.
 
+La base de donnée est maintenant créée et configurée ! 
+
+Pour utiliser Robert:
+* Dans le programme uWamp, cliquez sur le bouton 'www Site'. Celui ci ouvre un navigateur affichant la page qui liste les sites installés. Sur celle ci vous trouverez 'robert-master'. Il suffit de cliquer sur le lien pour utiliser Robert !
 
 ### 2. Installation du Robert pas à pas
 * **Téléchargez** le code source du Robert, et décompactez-le dans un dossier facile à retrouver.
