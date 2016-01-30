@@ -42,3 +42,5 @@ Configurer Robert:
 Utiliser Robert
 * Dans le programme uWamp, cliquez sur le bouton 'www Site'. Celui ci ouvre un navigateur affichant la page qui liste les sites installés. Sur celle ci vous trouverez 'robert-master'. Il suffit de cliquer sur le lien pour utiliser Robert et vous connecter grâce au log/pass suivant :
 > `log : root@robertmanager.org, pass: admin`
+
+A chaque démarrage de votre ordinateur vous devrez lancer uWamp pour accéder à la page.
