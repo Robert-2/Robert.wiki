@@ -21,7 +21,8 @@ La base de donnée est maintenant crée, il faut maintenant l'initialiser sa str
 * Il faut maintenant choisir le fichier qui se trouve dans <chemin de uWamp>\www\rober-master\config\BDD_default.sql. Une fois le fichier sélectionné, il faut cliquer sur le bouton exécuter en bas de la page.La base de donnée est maintenant créée et configurée ! 
 
 Configurer Robert:
-* Il faut avant toute chose **éditer le fichier** <chemin de uWamp>\www\rober-master\config\common.inc ( vous pouvez l'ouvrir avec notepad ) et **changer la ligne 42** en `define ("PASS", "root");` ( attention le point virgule à la fin est obligatoire. Enregistrez et fermez le fichier.	
+* Il faut avant toute chose **éditer le fichier** <chemin de uWamp>\www\rober-master\config\common.inc ( vous pouvez l'ouvrir avec notepad ) et **changer la ligne 42** en `define ("PASS", "root");` 
+(attention le point virgule à la fin est obligatoire). Enregistrez et fermez le fichier.	
 
 Utiliser Robert
 
