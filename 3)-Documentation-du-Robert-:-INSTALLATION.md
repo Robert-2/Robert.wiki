@@ -11,17 +11,17 @@ Cette procédure permet d'installer un environnement pour utiliser Robert sous w
 * [Télécharger Robert](https://github.com/RobertManager/robert/archive/master.zip)
 * Décompresser Robert dans le répertoire "**www**" de ùWamp
 * Revenir dans le dossier parent de ùWamp où se trouve le programme serveur **uwamp.exe** et l’exécuter.
+Création et configuration de la base de donnée.
 * Cliquer sur le bouton **PHPMyAdmin**, une fenêtre de navigation s'ouvre permettant de créer la base de donnée
 * Dans cette fenêtre, entrez le nom d'utilisateur 'root' et le mot de passe 'root'. 
 * Cliquer sur le menu '**Base de données**' en haut de la page.
 * Entrer 'robert' ( en minuscule ) et choisir l'interclassement 'utf8_general_ci'. La liste est longue, Il est vers la fin de celle ci. Cliquer sur 'Créer'.
 La base de donnée est maintenant crée, il faut maintenant l'initialiser sa structure.
 * Sur la gauche de la fenêtre apparaît la liste des base de données. Cliquer sur 'robert'. Puis dans le menu en haut de la fenêtre vous verrez un bouton '****Importer****'. Cliquer sur celui ci. Puis, une fois la page chargée sur 'Parcourir'.
-* Il faut maintenant choisir le fichier qui se trouve dans <chemin de uWamp>\www\rober-master\config\BDD_default.sql. Une fois le fichier sélectionné, il faut cliquer sur le bouton exécuter en bas de la page.
-
-La base de donnée est maintenant créée et configurée ! 
+* Il faut maintenant choisir le fichier qui se trouve dans <chemin de uWamp>\www\rober-master\config\BDD_default.sql. Une fois le fichier sélectionné, il faut cliquer sur le bouton exécuter en bas de la page.La base de donnée est maintenant créée et configurée ! 
 
 Pour utiliser Robert:
+* Il faut avant toute chose éditer le fichier <chemin de uWamp>\www\rober-master\config\common.inc ( vous pouvez l'ouvrir avec notepad ) et changer la ligne 42 en `define ("PASS", "root");` ( attention le point virgule à la fin est obligatoire. Enregistrez et fermez le fichier.	
 * Dans le programme uWamp, cliquez sur le bouton 'www Site'. Celui ci ouvre un navigateur affichant la page qui liste les sites installés. Sur celle ci vous trouverez 'robert-master'. Il suffit de cliquer sur le lien pour utiliser Robert !
 
 ### 2. Installation du Robert pas à pas
