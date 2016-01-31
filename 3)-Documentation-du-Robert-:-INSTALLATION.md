@@ -33,10 +33,10 @@ Création et configuration de la base de donnée.
 * Entrer **robert** ( en minuscule ) et choisir l'interclassement **utf8_general_ci**. La liste est longue, Il est vers la fin de celle ci. Cliquer sur **Créer**.
 La base de donnée est maintenant créée, il faut maintenant initialiser sa structure.
 * Sur la gauche de la fenêtre apparaît la liste des base de données. Cliquer sur **robert**. Puis dans le menu en haut de la fenêtre vous verrez un bouton **Importer**. Cliquer sur celui ci. Puis, une fois la page chargée sur **Parcourir**.
-* Il faut maintenant choisir le fichier qui se trouve dans <chemin de uWamp>\www\rober-master\config\BDD_default.sql. Une fois le fichier sélectionné, il faut cliquer sur le bouton exécuter en bas de la page.La base de donnée est maintenant créée et configurée ! 
+* Il faut maintenant choisir le fichier qui se trouve dans `\www\rober-master\config\BDD_default.sql`. Une fois le fichier sélectionné, il faut cliquer sur le bouton exécuter en bas de la page.La base de donnée est maintenant créée et configurée ! 
 
 Configurer Robert:
-* Il faut avant toute chose **éditer le fichier** <chemin de uWamp>\www\rober-master\config\common.inc ( vous pouvez l'ouvrir avec notepad ) et **changer la ligne 42** en `define ("PASS", "root");` 
+* Il faut avant toute chose **éditer le fichier** `\www\rober-master\config\common.inc` ( vous pouvez l'ouvrir avec notepad ) et **changer la ligne 42** en `define ("PASS", "root");` 
 (attention le point virgule à la fin est obligatoire). Enregistrez et fermez le fichier.	
 
 Utiliser Robert
