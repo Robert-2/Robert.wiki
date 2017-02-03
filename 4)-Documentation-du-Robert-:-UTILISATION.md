@@ -84,8 +84,43 @@ Robert n'a pas pour but de vous empêcher d'assigner des techniciens qui ne sera
 
 Vous verrez sur l'étape 4 qu'il est possible d'ajouter ou de supprimer des techniciens sur certaines journées lors d' évènements sur plusieurs jours.
 
+## Etape III : Choix du matériel
 
+Dans le menu supérieur vous avez les différentes options de filtrage pour afficher votre stock.
 
+Le premier bouton affiche le matériel par Pack ou le matériel au détail. L'icône "+" permet d'ajouter à la volé un matériel à votre base de donnée.
 
-## 3. Pour contribuer
+Ensuite les boutons de filtrage de votre liste de matériel :
 
+![categ-son](http://robertdemo.polosson.com/gfx/icones/categ-son.png)Ajoute les matériels de la catégorie Son
+
+![categ-lumiere](http://robertdemo.polosson.com/gfx/icones/categ-lumiere.png)Ajoute les matériels de la catégorie Lumière
+
+![categ-structures](http://robertdemo.polosson.com/gfx/icones/categ-structure.png)Ajoute les matériels de la catégorie Structures
+
+![categ-transport](http://robertdemo.polosson.com/gfx/icones/categ-transport.png)Ajoute les matériels de la catégorie Transport
+
+![categ-matosExterne](http://robertdemo.polosson.com/gfx/icones/matosExterne.png)Liste les matériels que vous avez enregistré comme externe à votre parc. Cette catégorie représente des matériels que vous louez chez un prestataire et que vous sous louez à votre bénéficiaire.
+
+### Gérer la disponibilité.
+
+Tout comme pour les techniciens Robert ne vous empêchera pas d'ajouter du matériel non disponible en stock. A la place une liste de matériel spéciale "A louer" sera créée. Elle est affichée en direct sur la partie droite de l'interface.
+
+**Ajout du matériel par Packs** C'est l'option d'affichage par défaut. Une liste affiche les packs correspondant à votre filtrage. Vous pouvez voir le détail du pack en cliquant sur son nom. La disponibilité de chaque matériel est affichée. Ajoutez des packs avec les boutons + et -. 
+
+**Ajout du matériel au détail** Cliquez simplement sur l'icône + de la ligne de votre matériel et entrez la quantité désirée. 
+
+### Etape IV, Récapitulatif / réservation / ajout de notes
+
+Sur cette étape le plan est décomposé en une suite de jours. Pour chaque jour vous pouvez ajouter une information qui apparaitra dans la feuille de route. Vous pouvez également ajouter ou supprimer des techniciens.
+
+Pour gérer les présences de techniciens cliquez sur le "+" et remplissez la boite de dialogue de la même façon que sur l'étape 2. Les informations seront donc uniquement pour la journée sélectionnée.
+
+Si vous voulez ajouter une remarque pour une journée (les horaires par exemple) tapez simplement la note dans la zone  de cette journée.
+
+### La validation 
+
+Vous pouvez valider votre évènement de 2 façons. 
+* Pour devis. Dans ce cas les informations sont enregistrées cependant le matériel utilisé n'est pas décompté pour les jours de l'évènement. Il est considéré comme non confirmé et une icône "?" s'affiche dans le calendrier. La confirmation se fera dans un second temps depuis le calendrier. 
+
+* Réservation directe. Dans ce cas l'évènement est directement confirmé. Les disponibilités des matériels et techniciens seront mises à jour.
