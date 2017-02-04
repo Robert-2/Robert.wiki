@@ -124,3 +124,22 @@ Vous pouvez valider votre évènement de 2 façons.
 * Pour devis. Dans ce cas les informations sont enregistrées cependant le matériel utilisé n'est pas décompté pour les jours de l'évènement. Il est considéré comme non confirmé et une icône "?" s'affiche dans le calendrier. La confirmation se fera dans un second temps depuis le calendrier. 
 
 * Réservation directe. Dans ce cas l'évènement est directement confirmé. Les disponibilités des matériels et techniciens seront mises à jour.
+
+Voilà, votre évènement est maintenant créé. La suite se passe sur la vue calendrier.
+
+### Créer un devis / facture
+
+Sur la vue calendrier, cliquez sur l'évènement que vous venez de créer. Une fenêtre vous propose un récapitulatif des informations du plan et vous permet de créer les devis/factures et d'ajouter des fichiers de travail au plan (par exemple un dossier technique au format PDF).
+
+Vous pouvez modifier le prix d'un devis ou d'une facture sur cette page. Sur la partie droite de la fenêtre, entrez soit une remise en pourcentage du total, soit un montant fixe. Ensuite cliquez sur "Créer la facture" ou "Créer le devis". Dans le cas d'un devis, une fenêtre apparait vous permettant de modifier les conditions générale de location. Vous pouvez créer de multiples devis mais bien sûr une seule facture.
+
+Le coût des technicien n'est pas inclus dans ce devis, les organisateur ayant la charge de déclarer les intermittents.
+
+### Déclaration des salaires des techniciens
+
+Pour aider à cette déclaration, le bouton "Imprimer récap" regroupe toutes les informations nécessaires à cette déclaration. En dernière section du récapitulatif, vous pouvez modifier les informations de nombre de jour travaillés et de coût journalier de chaque technicien pour calculer le total des coûts du personnel. Une fois ces informations modifiés si besoin, vous pouvez imprimer le récapitulatif et transmettre la partie "Infos Déclaration des techniciens
+" à l'employeur. Il aura sous la main toute les informations nécessaires pour faire les déclaration des intermittents (numéro de sécurité sociale, numéro de congés spectacle, numéro de GUSO ... informations enregistrées lors de la création de techniciens).
+
+### Récapitulatif de la prestation
+
+Le récapitulatif vous permet également d'imprimer une feuille de route avec toutes les informations utiles. Les contacts de la structure et des techniciens, les remarques journalières que vous avez pu entrer lors de la partie 4 de la création de l'évènement ainsi que le matériel à louer si nécéssaire.
