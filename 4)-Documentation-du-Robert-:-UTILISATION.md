@@ -23,8 +23,9 @@ Le sous menu est en haut de la page et permet de voir les actions disponibles po
 ### Les menus
 **Menu Calendrier**
 
-* Permet une vue des évènements sur une frise
+* Affiche une vue des évènements sur une frise
 * Permet de créer un évènement
+* Modifier/confirmer/deviser/facturer un évènement
 * Un système de notes pour la communication interne
 
 **Menu Matériel**
@@ -34,7 +35,7 @@ En haut de l'interface l'icône représentant un câble ![](http://robertdemo.po
 L'icône symbolisant un fly-case ![icone-pack-matos](http://robertdemo.polosson.com/gfx/icones/menu/mini-materiel.png) symbolise les packs matériel. Les packs sont des entités qui regroupent plusieurs matériels par exemple un pack peut contenir 1 micro, un pied de micro et 3 câbles micros. C'est un raccourci pour ajouter du matériel lors de la création d'évènements.
 
 **Menu Gens** (regroupe vos techniciens et vos utilisateurs)
-* Les techniciens peuvent être ajoutés à des évènements. Dans ce cas, ils apparaitrons dans la fiche récapitulative de l'évènement avec leurs coordonnées, servirons à calculer le prix d'un devis en fonction de leur taux horaire.
+* Les techniciens peuvent être ajoutés à des évènements. Dans ce cas, ils apparaitrons dans la fiche récapitulative de l'évènement avec leurs coordonnées, servirons à calculer le prix d'un devis en fonction de leur taux journalié.
 * Les utilisateurs sont les personnes qui ont un accès à Robert. Ils sont différenciés selon 3 niveaux:
     * Consultant : ils peuvent voir les évènements en cours mais ne peuvent pas en créer
     * Utilisateur : Ajoute au niveau consultant la possibilité de créer des évènements, du matériel, des structures...
@@ -133,7 +134,7 @@ Sur la vue calendrier, cliquez sur l'évènement que vous venez de créer. Une f
 
 Vous pouvez modifier le prix d'un devis ou d'une facture sur cette page. Sur la partie droite de la fenêtre, entrez soit une remise en pourcentage du total, soit un montant fixe. Ensuite cliquez sur "Créer la facture" ou "Créer le devis". Dans le cas d'un devis, une fenêtre apparait vous permettant de modifier les conditions générale de location. Vous pouvez créer de multiples devis mais bien sûr une seule facture.
 
-Le coût des technicien n'est pas inclus dans ce devis, les organisateur ayant la charge de déclarer les intermittents.
+> Le coût des technicien n'est pas inclus dans ce devis, les organisateur ont la charge de déclarer les intermittents, les auto-entrepreneurs facturent directement la structure.
 
 ### Déclaration des salaires des techniciens
 
