@@ -34,6 +34,7 @@ Assurez-vous d'avoir un accès au serveur MySQL ainsi qu'un compte phpMyAdmin po
 
 * Remplacez le fichier gfx/logo.jpg par votre fichier de logo.
 * Une fois connecté en tant qu'administrateur (`log : root@robertmanager.org, pass: admin`), rendez vous sur la page Infos du menu pour éditer les informations de votre structure.
+* Editez le fichier config/default_contrat.txt avec les lignes de votre contrat de location.
 
 **Changer le mot de passe par défaut du compte administrateur**
 
