@@ -22,19 +22,18 @@ Assurez-vous d'avoir un accès au serveur MySQL ainsi qu'un compte phpMyAdmin po
 ### 2.5 Configuration 
 
 **Configurer la base de donnée**
-* Ouvrez le fichier " **common.inc.php** " se trouvant dans le dossier "/config".
-* **modifiez les lignes 40 à 43** en mettant les bons codes d'accès au serveur MySQL, et le nom de la base de données, en vous inspirant de l'exemple, puis sauvegardez.
+* Ouvrez le fichier " **common.inc.php.dist** " se trouvant dans le dossier "/config".
+* **modifiez les lignes 40 à 43** en mettant les bons codes d'accès au serveur MySQL, et le nom de la base de données, en vous inspirant de l'exemple, puis sauvegardez le sous le nom **common.inc.php** dans le même repertoire.
 * Rendez-vous sur votre **phpMyAdmin**, créez une base de données si besoin, et entrez dedans.
 * Cliquez sur l'onglet " **Importer** ", puis sur le bouton "parcourir" allez chercher le fichier " **BDD_default.sql** " se trouvant dans le dossier "/config". Vous pouvez aussi copier-coller le contenu de ce fichier dans la zone de requête de l'onglet "SQL".
 * **Uploadez le code source** du Robert sur le serveur, dans le dossier racine du nom de domaine (ou sous-domaine) que vous avez choisi.
 * **Connectez-vous au Robert** grâce au log/pass suivant :
 > `log : root@robertmanager.org, pass: admin`
 
+
 **configurer les informations de votre structure**
 
-* Remplacez le fichier gfx/logo.jpg par votre fichier de logo.
-* Une fois connecté en tant qu'administrateur (`log : root@robertmanager.org, pass: admin`), rendez vous sur la page Infos du menu pour éditer les informations de votre structure.
-* Editez le fichier config/default_contrat.txt avec les lignes de votre contrat de location.
+* Une fois connecté en tant qu'administrateur (`log : root@robertmanager.org, pass: admin`), rendez vous sur la page **Infos** du menu pour éditer les informations de votre structure et uploader votre logo.
 
 **Changer le mot de passe par défaut du compte administrateur**
 
@@ -42,7 +41,10 @@ Dans le menu 'Gens', et le sous menu utilisateurs (icône du pirate), vous pouve
 
 ### 3. Mise à jour du Robert
 
--- en cours d'edition --
+Si vous n'avez pas utilisé Git pour installer Robert, téléchargez à nouveau le code source et écrasez votre ancienne installation.
+
+Si vous utilisez Git entrez la commande 
+>git pull
 
 ### 4. Cas d'installation portable sous windows avec µWamp
 Cette procédure permet d'installer un environnement pour utiliser Robert sous windows. Cette installation ne permet qu'un accès depuis une machine physique aux données.
